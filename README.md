@@ -38,9 +38,9 @@ Hands-on learning includes FHIR resource retrieval, terminology concepts, and he
 ## Education and Professional Development
 
 - MS, Technology Management — University of Maryland
-- BA
-- Graduate Certificate, Healthcare Informatics Project Management — University of Illinois Springfield (in progress)
-- Healthcare Project Management — NJIT professional development
+- BA, Interdisciplinary Studies — California State University, Dominguez Hills
+- Graduate Certificate, Project Management for Healthcare Informatics — University of Illinois Springfield (2027)
+- Certificate, Healthcare Project Management — New Jersey Institute of Technology (2027)
 
 ## Professional Direction
 
