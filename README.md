@@ -40,7 +40,7 @@ Hands-on learning includes FHIR resource retrieval, terminology concepts, and he
 - MS, Technology Management — University of Maryland
 - BA, Interdisciplinary Studies — California State University, Dominguez Hills
 - Graduate Certificate, Project Management for Healthcare Informatics — University of Illinois Springfield (2027)
-- Certificate, Healthcare Project Management — New Jersey Institute of Technology (2027)
+- Microcredential, Project Management in Healthcare — New Jersey Institute of Technology (2027)
 
 ## Professional Direction
 
